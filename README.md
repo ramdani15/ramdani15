@@ -42,6 +42,9 @@ Backend-focused engineer shipping production systems in **PHP (Laravel/Symfony),
 ### GitHub
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=ramdani15&show_icons=true&theme=tokyonight&hide_border=true" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramdani15&layout=compact&theme=tokyonight&hide_border=true" height="165">
+  <img src="https://streak-stats.demolab.com/?user=ramdani15&theme=tokyonight&hide_border=true" height="165">
+</p>
+
+<p>
+  <img src="https://github-profile-trophy.vercel.app/?username=ramdani15&theme=tokyonight&no-bg=true&no-frame=true&column=7" />
 </p>
