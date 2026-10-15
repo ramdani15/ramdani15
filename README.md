@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Ramdani 👋</h1>
-<p align="center">Backend Software Engineer · 6+ yrs · Lombok, Indonesia (Remote)</p>
+<p align="center">Software Engineer · 7+ yrs · Lombok, Indonesia · Remote · Open to work</p>
 
 <p align="center">
   <a href="https://ramdani15.dev"><img src="https://img.shields.io/badge/Portfolio-ramdani15.dev-7aa2f7?style=flat-square"></a>
-  <a href="https://www.linkedin.com/in/ramdani-ramdani-4380ba180/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/ramdani-ramdani"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:ramdaninformatika@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=flat-square&logo=gmail&logoColor=white"></a>
 </p>
 
@@ -11,7 +11,9 @@
 
 ### About
 
-Backend-focused engineer shipping production systems in **PHP (Laravel/Symfony), Go, Python (Django), TypeScript (NestJS)**. Comfortable across REST, GraphQL, and gRPC, with hands-on experience in GCP, AWS, Redis, and Elasticsearch. Track record across cost reduction, fraud mitigation, and large-scale automation — as both Engineer and Project Lead.
+Backend-focused engineer shipping production systems in **Go, PHP (Symfony, Laravel), Python (Django), and TypeScript (NestJS)**. I own initiatives end-to-end — design, implementation, API docs, cross-team alignment, and release — across trade-in, inventory, shipment, and scheduling domains. Comfortable across REST, GraphQL, and gRPC, with Kafka event flows, GCP/AWS, Redis, and Elasticsearch. Good at ramping on legacy systems, hardening them, and shipping new capability fast.
+
+Currently open to remote roles — available immediately.
 
 ### Tech
 
@@ -29,13 +31,17 @@ Backend-focused engineer shipping production systems in **PHP (Laravel/Symfony),
 ![Elasticsearch](https://img.shields.io/badge/-Elasticsearch-005571?logo=elasticsearch&logoColor=white)
 ![GCP](https://img.shields.io/badge/-GCP-4285F4?logo=googlecloud&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazonwebservices&logoColor=white)
+![Kafka](https://img.shields.io/badge/-Kafka-231F20?logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white)
 
 ### Selected work
 
 - **Paspor Sehat** — COVID-19 departure verification platform; nationwide rollout across airports, seaports, and train stations. Millions of passengers, integration with thousands of hospitals and multiple airlines. Presented to the Ministry of Health and the President of Indonesia.
-- **Jubelio Integration (Lead)** — End-to-end shipment flow across mobile, dashboard, and vendor systems. ~Rp 50+ million cost saving since release.
-- **MJ Abuse Control (Lead)** — Blocked 82 abusive accounts; mitigated ~Rp 500+ million fraud exposure.
-- **Inventory Movement** — Automation across ~86K+ SKUs; new-store bin setup under 5 minutes.
+- **SG Advance Trade In** — MVP trade-in flow for Singapore with Singpass identity validation and Stripe fund holds. Delivered on time against a ~1-month deadline with no major issues.
+- **Ad-hoc Task Runner** — Self-service service for recurring BAU work: ~15 requests/week down to ~1 per two weeks (~97% reduction).
+- **Multi Inventory Location** — Per-store bin capacity replacing region-level sharing. 86,000+ SKUs within a quarter; new-store bin setup under 5 minutes.
+- **Jubelio Integration** — Owned the end-to-end shipment flow across mobile, dashboard, and vendor systems. ~Rp 50,000,000 cost saving as of the last check, still accruing.
 
 → Full portfolio: **[ramdani15.dev](https://ramdani15.dev)**
 
